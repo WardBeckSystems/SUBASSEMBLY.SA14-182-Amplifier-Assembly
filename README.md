@@ -6,14 +6,26 @@ Ward-Beck Systems sub-assembly SA14-182. A circuit-board assembly used inside mo
 
 [M568P](https://wardbecksystems.github.io/WBSps.ca/PAGES/M568P.html) · [M568Q](https://wardbecksystems.github.io/WBSps.ca/PAGES/M568Q.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [19xx - M568P - 14-182-06-001 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/ROUTING/M568P/19xx%20-%20M568P%20-%2014-182-06-001%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
-- [19xx - M568P - B14-182-02-01.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/ROUTING/M568P/19xx%20-%20M568P%20-%20B14-182-02-01.jpg)
-- [19xx - M568Q - 14-182-02-002.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/ROUTING/M568Q/19xx%20-%20M568Q%20-%2014-182-02-002.jpg)
-- [19xx - M568Q - 14-182-06-002 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/ROUTING/M568Q/19xx%20-%20M568Q%20-%2014-182-06-002%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
-- [19xx - 14-182-02-001 - SA14-182 AMPLIFIER ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-182-02-001%20-%20SA14-182%20AMPLIFIER%20ASSEMBLY%20SCHEMATIC.jpg)
-- [19xx - 14-182-06-002 - SA14-182A AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-182-06-002%20-%20SA14-182A%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
+Drawing numbers read `14-182-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-182 | 14-182-06-001 (component layout) | M568P |
+| SA14-182A | 14-182-02-002 (schematic) · 14-182-06-002 (component layout) | M568Q |
+
+### SA14-182
+
+- [19xx - M568P - 14-182-06-001 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.ROUTING.M568P/blob/HEAD/SCHEMATICS/19xx%20-%20M568P%20-%2014-182-06-001%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `MODULES.ROUTING.M568P`
+- B14-182-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+
+### SA14-182A
+
+- [19xx - M568Q - 14-182-02-002.jpg](https://github.com/WardBeckSystems/MODULES.ROUTING.M568Q-Stereo-Assignment-Module/blob/HEAD/SCHEMATICS/19xx%20-%20M568Q%20-%2014-182-02-002.jpg) · `MODULES.ROUTING.M568Q-Stereo-Assignment-Module`
+- B14-182-02-002.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- [19xx - M568Q - 14-182-06-002 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.ROUTING.M568Q-Stereo-Assignment-Module/blob/HEAD/SCHEMATICS/19xx%20-%20M568Q%20-%2014-182-06-002%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `MODULES.ROUTING.M568Q-Stereo-Assignment-Module`
+- B14-182-06-002.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
