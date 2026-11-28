@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-182. A circuit-board assembly used inside mo
 
 [M568P](https://wardbecksystems.github.io/WBSps.ca/PAGES/M568P.html) · [M568Q](https://wardbecksystems.github.io/WBSps.ca/PAGES/M568Q.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [19xx - M568P - 14-182-06-001 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/ROUTING/M568P/19xx%20-%20M568P%20-%2014-182-06-001%20-%20AMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
